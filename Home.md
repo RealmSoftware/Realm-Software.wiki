@@ -1,4 +1,4 @@
-¿Bienvenido a la wiki de Titan!
+¡Bienvenido a la wiki de Titan!
 
 ## Misión
 
