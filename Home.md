@@ -1,4 +1,4 @@
 Welcome to the Titan wiki!
 
-Politica roles
-Politica nombres de proyectos
+Política roles
+Política nombres de proyectos
