@@ -4,6 +4,9 @@
 
 ## Políticas
 
+P01 Nombrar proyectos
+P02 Asignar roles
+
 ## Ética
 
 ## Procesos
