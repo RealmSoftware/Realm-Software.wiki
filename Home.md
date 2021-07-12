@@ -1,5 +1,7 @@
 ¡Bienvenido a la wiki del equipo de Realm!
 
+Desde este sitio podrás conocer nuestra forma de trabajo
+
 ## Misión
 
 Impulsar digitalmente el crecimiento del mundo
