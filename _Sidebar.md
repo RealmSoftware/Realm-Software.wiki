@@ -4,7 +4,7 @@
 
 ## Políticas
 
-* [P01 Nombrar proyectos](https://github.com/Titan-Software/Titan/wiki)
+* [P01 Nombrar proyectos](https://github.com/RealmSoftware/Realm-Software/wiki/P01-Nombrar-proyectos)
 
 P02 Asignar roles
 
