@@ -19,7 +19,7 @@
 * [P6 Monitorear riesgos](https://github.com/RealmSoftware/Realm-Software/wiki/P6-Monitorear-riesgos)
 * [P7 Programar en parejas](https://github.com/RealmSoftware/Realm-Software/wiki/P7-Programar-en-parejas)
 * [P8 Definir objetivos de proyecto](https://github.com/RealmSoftware/Realm-Software/wiki/P8-Definir-objetivos-de-proyecto)
-
+* [P9 Hacer reporte de estado](https://github.com/RealmSoftware/Realm-Software/wiki/P9-Hacer-reporte-de-estado)
 
 ## Guías
 
