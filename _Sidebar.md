@@ -14,6 +14,7 @@
 * [P1 Definir forma de trabajo](https://github.com/RealmSoftware/Realm-Software/wiki/P1-Definir-forma-de-trabajo)
 * [P2 Realizar junta con cliente](https://github.com/RealmSoftware/Realm-Software/wiki/P2-Realizar-juntas-con-Clientes)
 * [P3 Tomar desiciones](https://github.com/RealmSoftware/Realm-Software/wiki/P3-Tomar-desiciones)
+* [P4 Reportar falta al código de ética](https://github.com/RealmSoftware/Realm-Software/wiki/P4-Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
 
 ## Guías
 
