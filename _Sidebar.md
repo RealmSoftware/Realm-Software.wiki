@@ -20,6 +20,13 @@
 * [P7 Programar en parejas](https://github.com/RealmSoftware/Realm-Software/wiki/P7-Programar-en-parejas)
 * [P8 Definir objetivos de proyecto](https://github.com/RealmSoftware/Realm-Software/wiki/P8-Definir-objetivos-de-proyecto)
 * [P9 Hacer reporte de estado](https://github.com/RealmSoftware/Realm-Software/wiki/P9-Hacer-reporte-de-estado)
+* [P10 Realizar auditoría](https://github.com/RealmSoftware/Realm-Software/wiki/P10-Realizar-auditor%C3%ADa)
+* [P11 Definir plan de proyecto](https://github.com/RealmSoftware/Realm-Software/wiki/P11-Definir-plan-de-proyecto)
+* [P12 Convertir retroalimentación a tareas de plan](https://github.com/RealmSoftware/Realm-Software/wiki/P12-Convertir-retroalimentaci%C3%B3n-a-tareas-de-plan)
+* [P13 Identificar necesidades del cliente](https://github.com/RealmSoftware/Realm-Software/wiki/P13-Identificar-necesidades-del-cliente)
+
+
+
 
 ## Guías
 
