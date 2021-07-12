@@ -4,7 +4,8 @@
 
 ## Políticas
 
-P01 Nombrar proyectos
+* [P01 Nombrar proyectos](https://github.com/Titan-Software/Titan/wiki)
+
 P02 Asignar roles
 
 ## Ética
