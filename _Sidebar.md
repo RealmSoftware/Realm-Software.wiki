@@ -16,6 +16,8 @@
 * [P3 Tomar desiciones](https://github.com/RealmSoftware/Realm-Software/wiki/P3-Tomar-desiciones)
 * [P4 Reportar falta al código de ética](https://github.com/RealmSoftware/Realm-Software/wiki/P4-Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
 * [P5 Resolver conflictos](https://github.com/RealmSoftware/Realm-Software/wiki/P5-Resolver-conflictos)
+* [P6 Monitorear riesgos](https://github.com/RealmSoftware/Realm-Software/wiki/P6-Monitorear-riesgos)
+
 
 ## Guías
 
