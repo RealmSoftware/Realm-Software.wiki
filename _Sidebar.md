@@ -12,6 +12,7 @@
 ## Procesos
 
 * [P1 Definir forma de trabajo](https://github.com/RealmSoftware/Realm-Software/wiki/P1-Definir-forma-de-trabajo)
+* [P2 Realizar junta con cliente](https://github.com/RealmSoftware/Realm-Software/wiki/P2-Realizar-juntas-con-Clientes)
 
 ## Guías
 
