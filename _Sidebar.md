@@ -35,6 +35,7 @@
 ## Plantillas
 
 * [PL1 Minutas](https://docs.google.com/document/d/1ONxa2fRn6_8uPD33R1XCOmVXTlOQmcA4xHdSnUO8nxk/edit)
+* [PL2 Cotizaciones](https://docs.google.com/spreadsheets/d/1S-hEAM2cHzXUzW9C4Py1kn-5kYB65fzhlqlAL-3jx0o/edit?usp=sharing)
 
 ## Recursos generales
 
