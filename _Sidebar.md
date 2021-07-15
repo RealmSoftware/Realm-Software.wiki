@@ -4,8 +4,8 @@
 
 ## Políticas
 
-* [PO1 Nombrar proyectos](https://github.com/RealmSoftware/Realm-Software/wiki/P01-Nombrar-proyectos)
-* [PO2 Asignar roles](https://github.com/RealmSoftware/Realm-Software/wiki/P02-Asignar-roles)
+* [POL1 Nombrar proyectos](https://github.com/RealmSoftware/Realm-Software/wiki/P01-Nombrar-proyectos)
+* [POL2 Asignar roles](https://github.com/RealmSoftware/Realm-Software/wiki/P02-Asignar-roles)
 
 ## Ética
 
