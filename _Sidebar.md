@@ -34,5 +34,7 @@
 
 ## Plantillas
 
+* [PL1 Minutas](https://docs.google.com/document/d/1ONxa2fRn6_8uPD33R1XCOmVXTlOQmcA4xHdSnUO8nxk/edit)
+
 ## Recursos generales
 
